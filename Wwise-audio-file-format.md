@@ -1,0 +1,1 @@
+http://wayback.archive.org/web/20130616113716/http://code.google.com/p/rocksmith-custom-song-creator/wiki/OggFileFormat
