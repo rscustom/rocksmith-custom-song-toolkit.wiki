@@ -5,10 +5,11 @@ When I obtain songs that are in PC format, and I want to convert them all automa
 * Buy Rocksmith 2014 on Steam
 * Download the [latest release](https://github.com/rscustom/rocksmith-custom-song-toolkit/releases) of the Rocksmith Custom Song Toolkit for macOS (stable or not)
 * Make sure you have installed [Mono Framework](https://www.mono-project.com/download/stable/#download-mac)
-* Make sure you have bought at least one DLC from steam (Cherub Rock for example), and note its `appid` from the list here: https://github.com/rscustom/rocksmith-custom-song-toolkit/blob/master/RocksmithToolkitLib/RocksmithToolkitLib.SongAppId.xml 
-(to get appid of your bought dlc lok at address bar, **digits** after */app/* word is your `appid`)
+* Make sure you have bought at least one DLC from steam (Cherub Rock for example), and note its `appid` from the list here: [RocksmithToolkitLib.SongAppId.xml](https://github.com/rscustom/rocksmith-custom-song-toolkit/blob/master/RocksmithToolkitLib/RocksmithToolkitLib.SongAppId.xml)
+(to get appid of your bought dlc look at address bar, **digits** after */app/* word is your `appid`)
 
 You can then execute the following script (make sure to change the first variables accordingly to your specifics)
+
 ```bash
 songFolder=~/Downloads/songs
 rocksmithToolkitLocation=~/Downloads/RocksmithCustomSongToolkit.app
