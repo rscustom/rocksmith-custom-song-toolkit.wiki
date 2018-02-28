@@ -5,6 +5,7 @@ Welcome to the rocksmith-custom-song-toolkit wiki!
 Feel free to create your own topics to cover usage of the toolkit and solve some typical problems :)
 
 Content:
+
 [Batch Convert CDLC for macOS](https://github.com/rscustom/rocksmith-custom-song-toolkit/wiki/Batch-Convert-CDLC-for-macOS)
 [Wwise audio file format](https://github.com/rscustom/rocksmith-custom-song-toolkit/wiki/Wwise-audio-file-format)
 
