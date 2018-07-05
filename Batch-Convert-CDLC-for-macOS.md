@@ -11,7 +11,7 @@ When I obtain songs that are in PC format, and I want to convert them all automa
 You can then execute the following script (make sure to change the first variables accordingly to your specifics)
 
 ```bash
-songFolder=~/Downloads/songs
+songsFolder=~/Downloads/songs
 rocksmithToolkitLocation=~/Downloads/RocksmithCustomSongToolkit.app
 appId=492987
 
