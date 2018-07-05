@@ -14,10 +14,11 @@ You can then execute the following script (make sure to change the first variabl
 songsFolder=~/Downloads/songs
 rocksmithToolkitLocation=~/Downloads/RocksmithCustomSongToolkit.app
 appId=492987
+monoPath=/Library/Frameworks/Mono.framework/Versions/Current/bin/mono
 
 # Delete already existing mac songs from download folder which do not work
 find $songsFolder -name "*_m.psarc" -exec rm {} \;
 
 # Convert the songs from pc to mac format in same folder
-find $songsFolder -name "*_p.psarc" -exec mono $rocksmithToolkitLocation/Contents/Resources/cdlcconverter.exe --sp Pc --tp Mac --appid $appId -i {} \;
+find $songsFolder -name "*_p.psarc" -exec $monoPath $rocksmithToolkitLocation/Contents/Resources/cdlcconverter.exe --sp Pc --tp Mac --appid $appId -i {} \;
 ```
