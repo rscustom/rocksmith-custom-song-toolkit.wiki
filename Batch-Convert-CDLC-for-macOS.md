@@ -20,5 +20,5 @@ monoPath=/Library/Frameworks/Mono.framework/Versions/Current/bin/mono
 find $songsFolder -name "*_m.psarc" -exec rm {} \;
 
 # Convert the songs from pc to mac format in same folder
-find $songsFolder -name "*_p.psarc" -exec $monoPath $rocksmithToolkitLocation/Contents/Resources/cdlcconverter.exe --sp Pc --tp Mac --appid $appId -i {} \;
+find $songsFolder -name "*_p.psarc" -exec $monoPath $rocksmithToolkitLocation/Contents/Resources/cdlcconverter.exe -s Pc -t Mac --appid $appId -i {} \;
 ```
